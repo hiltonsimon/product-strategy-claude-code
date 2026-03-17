@@ -28,19 +28,19 @@ Run `/strategy-setup` in Claude Code. This creates the folder structure and walk
 
 ### Step 1: Feed the Machine — "What do we know?"
 
-**You do:** Drop everything you have into the `/inputs/` folder. Any format works — PDFs, screenshots, text files, pasted notes, spreadsheets. The more the better. Imperfect is fine.
+**You do:** Drop your documents into the `/inputs/` subfolders. See `inputs/README.md` for a full guide on what goes where. Any format works — PDFs, screenshots, text files, pasted notes, spreadsheets.
 
-Things to include:
-- Website copy, pitch decks, about pages, vision/mission statements
-- Customer research — interview notes, surveys, NPS data, support themes
-- Product info — feature lists, analytics, usage data
-- Competitor info — their websites, reviews, comparison notes, market reports
-- Sales/marketing materials — win/loss analysis, messaging, pricing
-- Business context — board reports, financial targets, team structure
+The inputs are organised into three folders:
+- **`inputs/company/`** — what you build, how the business runs, how you go to market
+- **`inputs/customers/`** — what customers say, what they do, who they are
+- **`inputs/market/`** — competitors and industry trends
+
+🚫 `company/` and `customers/` are **required** — the process won't start without at least one file in each.
+⚠️ `market/` is **recommended** — without it, Step 3 (differentiation) will block.
 
 **Then run:** `/strategy-feed`
 
-Claude reads everything, synthesises it, and works with you to map your **current customer segments** across dimensions like type, region, size, vertical, and use case. This "before picture" is critical — you need to understand who you serve today before you can decide how that should change.
+Claude checks your inputs against the requirements, reads everything, synthesises it, and works with you to map your **current customer segments** across dimensions like type, region, size, vertical, and use case. This "before picture" is critical — you need to understand who you serve today before you can decide how that should change.
 
 **Output:** `strategy/01-context-base.md`
 
@@ -105,20 +105,33 @@ Before finalising, it **war-games likely objections** from stakeholders — Sale
 ## Folder Structure
 
 ```
-/inputs/                          # Your raw documents (any format)
-/strategy/
+inputs/
+├── company/                      # Everything about you
+│   ├── product/                  #   What you build and sell
+│   ├── business/                 #   Goals, finances, team, operations
+│   └── go-to-market/             #   How you sell, price, position
+├── customers/                    # Everything about your customers
+│   ├── research/                 #   What customers say (interviews, surveys, feedback)
+│   └── data/                     #   What customers do (analytics, CRM, segments)
+├── market/                       # Everything about the world around you
+│   ├── competitors/              #   Who else solves this problem
+│   └── trends/                   #   Industry shifts, market reports
+└── README.md                     # Full guide on what goes where
+
+strategy/
   01-context-base.md              # Step 1 output
   02-who-we-serve.md              # Step 2 output
   03-right-to-win.md              # Step 3 output
   04-strategy-on-a-page.md        # Step 4 output
-/.claude/commands/                # The slash commands (don't edit unless customising)
+
+.claude/commands/                 # The slash commands (don't edit unless customising)
 ```
 
 ## Tips
 
 - **Each step is one conversation.** Run the command, work through it with Claude, produce the output. Start a new conversation for the next step.
 - **You can re-run any step.** If you get new customer research, run `/strategy-feed` again. If your segment thinking evolves, re-run `/strategy-who`. Each step reads the previous outputs.
-- **Add documents any time.** Drop new files into `/inputs/` whenever you get them. Run `/strategy-status` to see if any artefacts need updating.
+- **Add documents any time.** Drop new files into the right subfolder in `/inputs/` whenever you get them. Run `/strategy-status` to see if any artefacts need updating.
 - **Be honest.** The process only works if you are. Claude will push you on aspirational claims — let it.
 - **Strategy is choice.** If your strategy doesn't make you uncomfortable about what you're *not* doing, it's probably not a strategy yet.
 
