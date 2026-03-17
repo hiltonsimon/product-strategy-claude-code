@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/Users/simonhilton/Product Strategy Claude Code/.claude/commands\")",
+      "Bash(mkdir -p \"/Users/simonhilton/Product Strategy Claude Code/inputs\")",
+      "Bash(mkdir -p \"/Users/simonhilton/Product Strategy Claude Code/strategy\")",
+      "Bash(mkdir -p inputs/company-and-product inputs/customer-research inputs/usage-data inputs/competitor-and-market inputs/sales-and-marketing inputs/business-context inputs/strategy)",
+      "Bash(touch inputs/company-and-product/.gitkeep inputs/customer-research/.gitkeep inputs/usage-data/.gitkeep inputs/competitor-and-market/.gitkeep inputs/sales-and-marketing/.gitkeep inputs/business-context/.gitkeep inputs/strategy/.gitkeep)",
+      "Bash(mkdir -p inputs/internal-documents)",
+      "Bash(touch inputs/internal-documents/.gitkeep)"
+    ]
+  }
+}
