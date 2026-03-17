@@ -46,7 +46,7 @@ Drop your documents into the folders below. Any format works — PDFs, screensho
 - Churn reasons or cancellation feedback
 - Meeting notes from customer conversations
 
-### `customers/data/` — What customers do and who they are
+### `customers/product-usage-data/` — What customers do and who they are
 - Product analytics exports or dashboards
 - Feature adoption data
 - Engagement or retention metrics
@@ -77,6 +77,4 @@ Drop your documents into the folders below. Any format works — PDFs, screensho
 
 ## Requirements
 
-🚫 **`company/`** and **`customers/`** must each have at least one file before the process will start.
-
-⚠️ **`market/`** is strongly recommended. Without competitor context, Step 3 (differentiation) will block.
+🚫 All three folders — **`company/`**, **`customers/`**, and **`market/`** — must each have at least one file before the process will start.

@@ -24,7 +24,7 @@ inputs/
 ├── customers/            ← 🚫 REQUIRED
 │   ├── research/
 │   └── data/
-└── market/               ← ⚠️ RECOMMENDED
+└── market/               ← 🚫 REQUIRED
     ├── competitors/
     └── trends/
 ```
@@ -41,9 +41,9 @@ See `inputs/README.md` for full guidance on what goes in each folder.
    | `company/business/` | ✅ or ❌ Empty | [list files] |
    | `company/go-to-market/` | ✅ or ❌ Empty | [list files] |
    | `customers/research/` | ✅ or ❌ Empty | [list files] |
-   | `customers/data/` | ✅ or ❌ Empty | [list files] |
-   | `market/competitors/` | ✅ or ⚠️ Empty | [list files] |
-   | `market/trends/` | ✅ or ⚠️ Empty | [list files] |
+   | `customers/product-usage-data/` | ✅ or ❌ Empty | [list files] |
+   | `market/competitors/` | ✅ or ❌ Empty | [list files] |
+   | `market/trends/` | ✅ or ❌ Empty | [list files] |
 
    Also check for any files placed directly in `/inputs/` or in the top-level folders (not in a subfolder). If found, tell the user which subfolder each file should be moved to and ask them to reorganise before proceeding.
 
@@ -53,7 +53,8 @@ See `inputs/README.md` for full guidance on what goes in each folder.
 3. **If `inputs/customers/` has no files in any subfolder — STOP.** Tell the user:
    - *"I need at least one source that reflects what customers actually say or do — interview notes, survey results, support tickets, reviews, or usage data. A strategy without customer evidence is fiction. Even 3 bullet points from a recent customer call would count."*
 
-4. **If `inputs/market/` has no files in any subfolder — WARN but proceed.** Add a prominent `⚠️ INPUT GAPS` section at the top of the output file, noting that the strategy will lack competitive grounding. This gap carries forward — Step 3 (`/strategy-win`) will block without competitor context.
+4. **If `inputs/market/` has no files in any subfolder — STOP.** Tell the user:
+   - *"I need at least one source about your competitive landscape — competitor websites, comparison docs, reviews of competitors, or even a few bullet points on who you lose deals to. You can't build a differentiated strategy without knowing what you're differentiating from."*
 
 5. **If the `/inputs/` folder is empty, doesn't exist, or has no subfolder structure — STOP immediately.** Direct the user to run `/strategy-setup` to create the folder structure and understand what to provide.
 
@@ -149,7 +150,7 @@ Write the final synthesis to `strategy/01-context-base.md` with this structure:
 ## Input Readiness
 - Company: ✅ [or ⚠️ Thin — note which subfolders were empty]
 - Customers: ✅ [or ⚠️ Thin — note which subfolders were empty]
-- Market: ✅ [or ⚠️ Missing — strategy may lack competitive grounding]
+- Market: ✅ [or ⚠️ Thin — note which subfolders were empty]
 
 ---
 *Synthesised from [X] documents on [date]*

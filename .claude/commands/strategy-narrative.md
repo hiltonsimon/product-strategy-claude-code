@@ -18,13 +18,11 @@ If any are missing, tell the user which steps to complete first.
 ### Quality Gate — Final Check Before Writing the Strategy
 Read the **Input Readiness** section at the bottom of `01-context-base.md`. This is the last line of defence before a strategy document is produced.
 
-1. **If Company or Customers is ⚠️ Thin or missing** — **STOP. Do not write the strategy.** Tell the user:
+1. **If any of Company, Customers, or Market is ⚠️ Thin or missing** — **STOP. Do not write the strategy.** Tell the user:
    - *"I won't produce a strategy document with gaps in the foundation. A strategy on a page will be shared across the organisation and used to make decisions — it needs to be grounded in evidence, not assumptions."*
-   - Point them to the specific gaps and what to add to `inputs/company/` or `inputs/customers/`.
+   - Point them to the specific gaps and what to add.
 
-2. **If Market is ⚠️ Missing** — **WARN prominently** and add a visible disclaimer at the top of the output document: `> ⚠️ This strategy was produced without competitor or market analysis. Differentiation claims and "how we win" sections should be treated as hypotheses until validated against the competitive landscape.`
-
-4. **If all categories are ✅** — proceed normally.
+2. **If all categories are ✅** — proceed normally.
 
 ## Your Task
 

@@ -19,7 +19,7 @@ Read the **Input Readiness** section at the bottom of `01-context-base.md`. Appl
    - *"Step 2 is about choosing who to serve. Without customer evidence, we'd be guessing. I need you to add at least one source to `inputs/customers/` — interview notes, survey results, support tickets, reviews, usage data, or segment breakdowns."*
    - Suggest they re-run `/strategy-feed` after adding inputs.
 
-2. **If Market is ⚠️ Missing** — **WARN prominently** at the start of the conversation. You can proceed, but note that segment attractiveness assessments will lack competitive context. Ask the user: *"We don't have competitor information. Can you tell me verbally who your main 2-3 alternatives are and roughly how they differ? I need this to assess whether your segment choices are winnable."*
+2. **If Market is ⚠️ Thin** — **WARN prominently** at the start of the conversation. You can proceed, but note that segment attractiveness assessments will lack competitive context. Ask the user: *"Our market inputs are thin. Can you tell me verbally who your main 2-3 alternatives are and roughly how they differ? I need this to assess whether your segment choices are winnable."*
 
 3. **If all required categories are ✅** — proceed normally.
 

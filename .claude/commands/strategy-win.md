@@ -19,8 +19,7 @@ Also re-read any competitor information, customer research, and product data in 
 ### Quality Gate — Check Input Readiness
 Read the **Input Readiness** section at the bottom of `01-context-base.md`. Apply these rules:
 
-1. **If Market is ⚠️ Missing** — **STOP. Do not proceed.** You cannot assess differentiation or "right to win" without knowing what you're differentiating *from*. Tell the user:
-   - *"Step 3 is about why customers should choose you over alternatives. Without any competitor or market context, I can't help you find real differentiation — only imagined differentiation. Please add competitor information to `inputs/market/competitors/` (their websites, comparison notes, reviews, or even a few bullet points on who you lose deals to) and re-run `/strategy-feed`."*
+1. **If Market is ⚠️ Thin** — **WARN prominently.** You can proceed, but flag that differentiation claims may lack competitive grounding. Push harder on the "Could a competitor say exactly the same thing?" test in Phase 3.
 
 2. **If Customers is ⚠️ Thin** — **WARN prominently.** You can proceed, but flag that differentiation claims will be assumptions, not validated. Push harder on the "Would a customer actually agree?" test in Phase 3.
 

@@ -35,8 +35,7 @@ The inputs are organised into three folders:
 - **`inputs/customers/`** — what customers say, what they do, who they are
 - **`inputs/market/`** — competitors and industry trends
 
-🚫 `company/` and `customers/` are **required** — the process won't start without at least one file in each.
-⚠️ `market/` is **recommended** — without it, Step 3 (differentiation) will block.
+🚫 All three folders are **required** — the process won't start without at least one file in each.
 
 **Then run:** `/strategy-feed`
 
@@ -112,7 +111,7 @@ inputs/
 │   └── go-to-market/             #   How you sell, price, position
 ├── customers/                    # Everything about your customers
 │   ├── research/                 #   What customers say (interviews, surveys, feedback)
-│   └── data/                     #   What customers do (analytics, CRM, segments)
+│   └── product-usage-data/                     #   Analytics, feature adoption, retention, CRM
 ├── market/                       # Everything about the world around you
 │   ├── competitors/              #   Who else solves this problem
 │   └── trends/                   #   Industry shifts, market reports

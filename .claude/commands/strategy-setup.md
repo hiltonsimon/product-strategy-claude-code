@@ -16,7 +16,7 @@ Welcome the user and set them up for the strategy process. Do the following:
    │   └── go-to-market/
    ├── customers/              ← Everything about your customers
    │   ├── research/
-   │   └── data/
+   │   └── product-usage-data/
    └── market/                 ← Everything about the world around you
        ├── competitors/
        └── trends/
@@ -39,12 +39,12 @@ Welcome the user and set them up for the strategy process. Do the following:
 3. **Point them to the README.** Tell the user to open `inputs/README.md` for a full guide on what to put in each folder. Give them a quick summary:
 
    - **`company/`** 🚫 Required — what you build, how the business runs, how you go to market
-   - **`customers/`** 🚫 Required — what customers say (research) and what they do (data)
-   - **`market/`** ⚠️ Recommended — competitors and industry trends
+   - **`customers/`** 🚫 Required — what customers say (research) and what they do (product usage data)
+   - **`market/`** 🚫 Required — competitors and industry trends
 
    Any format works — PDFs, screenshots, text files, pasted notes, spreadsheets, images. If unsure where something goes, pick the closest subfolder — the process reads everything.
 
-   **Important:** The process enforces these requirements. If you try to run `/strategy-feed` without files in `company/` and `customers/`, it will tell you what's missing and ask you to come back. Step 3 (differentiation) will block without competitor context in `market/`.
+   **Important:** The process enforces these requirements. All three folders must have at least one file before `/strategy-feed` will proceed. It will tell you exactly what's missing and ask you to come back.
 
 4. **Check if they already have inputs.** Read the `/inputs/` folder. If documents are already there, acknowledge what you see and suggest they run `/strategy-feed` next. If empty, tell them to add their documents and come back.
 
