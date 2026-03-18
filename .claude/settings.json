@@ -7,7 +7,14 @@
       "Bash(mkdir -p inputs/company-and-product inputs/customer-research inputs/usage-data inputs/competitor-and-market inputs/sales-and-marketing inputs/business-context inputs/strategy)",
       "Bash(touch inputs/company-and-product/.gitkeep inputs/customer-research/.gitkeep inputs/usage-data/.gitkeep inputs/competitor-and-market/.gitkeep inputs/sales-and-marketing/.gitkeep inputs/business-context/.gitkeep inputs/strategy/.gitkeep)",
       "Bash(mkdir -p inputs/internal-documents)",
-      "Bash(touch inputs/internal-documents/.gitkeep)"
+      "Bash(touch inputs/internal-documents/.gitkeep)",
+      "Bash(mv \"inputs/company/business/Mission Vision ValueProp - Terraverde.md\" \"inputs/company/go-to-market/Mission Vision ValueProp - Terraverde.md\")",
+      "Bash(mv \"inputs/market/trends/Market Outlook & Competitive Landscape - Terraverde.md\" \"inputs/market/competitors/Market Outlook & Competitive Landscape - Terraverde.md\")",
+      "Bash(mv \"md/Product Metrics & Health - Terraverde.md\" \"inputs/customers/product-usage-data/\")",
+      "Bash(mv \"md/Customer Research & Feedback Log - Terraverde.md\" \"inputs/customers/research/\")",
+      "Bash(mv \"md/User Personas & Jobs to Be Done - Terraverde.md\" \"inputs/customers/research/\")",
+      "Bash(mv \"md/Competitive Analysis - Terraverde.md\" \"inputs/market/competitors/\")",
+      "Bash(mv \"md/Go-to-Market & Messaging - Terraverde.md\" \"inputs/company/go-to-market/\")"
     ]
   }
 }
