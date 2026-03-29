@@ -14,7 +14,23 @@
       "Bash(mv \"md/Customer Research & Feedback Log - Terraverde.md\" \"inputs/customers/research/\")",
       "Bash(mv \"md/User Personas & Jobs to Be Done - Terraverde.md\" \"inputs/customers/research/\")",
       "Bash(mv \"md/Competitive Analysis - Terraverde.md\" \"inputs/market/competitors/\")",
-      "Bash(mv \"md/Go-to-Market & Messaging - Terraverde.md\" \"inputs/company/go-to-market/\")"
+      "Bash(mv \"md/Go-to-Market & Messaging - Terraverde.md\" \"inputs/company/go-to-market/\")",
+      "Bash(cp \"Company Overview - Forkful.md\" \"../inputs/company/business/\")",
+      "Bash(cp \"INTERNAL - Strategy Notes & Open Questions.md\" \"../inputs/company/business/\")",
+      "Bash(cp \"Stakeholder Map & Working Context - Forkful.md\" \"../inputs/company/business/\")",
+      "Bash(cp \"Product Overview & Roadmap - Forkful.md\" \"../inputs/company/product/\")",
+      "Bash(cp \"Product Strategy Decisions & Open Questions - Forkful.md\" \"../inputs/company/product/\")",
+      "Bash(brew list:*)",
+      "Bash(pandoc README.md -o README.pdf --pdf-engine=xelatex)",
+      "Bash(pandoc README.md -o README.pdf)",
+      "Bash(pandoc README.md -o README.pdf --pdf-engine=weasyprint)",
+      "Bash(pandoc README.md -t html5 -o README.html --standalone --metadata title=\"Product Strategy Builder\")",
+      "Bash(npx --yes md-to-pdf \"/Users/simonhilton/Documents/Code/Product Strategy Claude Code/README.md\")",
+      "Bash(npx puppeteer:*)",
+      "Bash(PUPPETEER_PRODUCT=chrome npx --yes puppeteer browsers install chrome)",
+      "Read(//Applications/Google Chrome.app/Contents/MacOS/**)",
+      "Bash(PUPPETEER_EXECUTABLE_PATH=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" npx --yes md-to-pdf \"/Users/simonhilton/Documents/Code/Product Strategy Claude Code/README.md\" --launch-options '{\"\"executablePath\"\": \"\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"\"}')",
+      "Bash(gh api:*)"
     ]
   }
 }
